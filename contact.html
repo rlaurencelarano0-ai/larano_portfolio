@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | R Laurence P Larano</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link
+    rel="stylesheet"
+    href="vendor/leaflet/dist/leaflet.css"
+  />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="logo">R Laurence P Larano</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">&#9776;</button>
+      <nav id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="activities.html">Activities</a>
+        <a href="contact.html" class="active">Contact</a>
+        <button id="themeToggle" class="btn-icon" title="Toggle Theme">🌙</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container section contact-wrapper">
+    <p class="eyebrow">CHAPTER III</p>
+    <h1 class="page-title">Contact</h1>
+    <p class="muted-text" style="margin-bottom: 28px;">
+      Have a question or want to say hello? Send a message using the form below.
+    </p>
+
+    <div class="editorial-block">
+      <form id="contactForm">
+        <div class="form-group">
+          <label for="contactName">Your Name</label>
+          <input type="text" id="contactName" placeholder="Full name" required />
+        </div>
+        <div class="form-group">
+          <label for="contactEmail">Email Address</label>
+          <input type="email" id="contactEmail" placeholder="you@example.com" required />
+        </div>
+        <div class="form-group">
+          <label for="contactMessage">Message</label>
+          <textarea id="contactMessage" rows="5" placeholder="Write your message here..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+      </form>
+      <p id="formFeedback" class="feedback-msg hidden"></p>
+    </div>
+
+    <section class="locations-section" aria-labelledby="locationsTitle">
+      <h2 id="locationsTitle">Important Locations in Manolo Fortich</h2>
+      <p class="muted-text">Explore ten local schools, public services, and landmarks. Select a pin for details.</p>
+      <div id="importantLocationsMap" class="locations-map" role="application" aria-label="Map of ten important locations in Manolo Fortich, Bukidnon"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> R Laurence P Larano. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="vendor/leaflet/dist/leaflet.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
